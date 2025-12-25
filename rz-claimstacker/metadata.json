@@ -1,0 +1,5 @@
+{
+  "name": "RZ ClaimStacker",
+  "description": "RZ ClaimStacker - A client-exclusive evidence gathering app for VA claim packages using Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
